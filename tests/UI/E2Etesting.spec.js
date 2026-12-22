@@ -1,10 +1,16 @@
-import { test } from "../../fixtures/Loginfixture";
-import user from '../../test-data/userData.json'
+import{test, expect} from '@playwright/test'
+
+test('End to end testing', async({page})=>{
+
+   await page.goto('https://demoblaze.com/index.html')
+
+   await page.getByRole('link',{name:'Log in'}).click()
+   await page.locator('#loginusername').fill('pavanol')
+   await page.locator('#loginpassword').fill('test@123')
+   await page.getByRole('button',{name:'Log in'}).click()
 
 
-test('E2E', async ({page, loginPage,cart})=>{
+   await page.waitForTimeout(3000)
 
-    await cart.addtocart(user.productname)
 
-    await page.waitForTimeout(5000)
 })
