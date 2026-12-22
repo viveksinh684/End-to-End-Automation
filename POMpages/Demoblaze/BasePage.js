@@ -15,13 +15,11 @@ export class BasePage{
                         path:`error-${Date.now()}.png`,
                         fullPage:true
                     })
-                }
-                throw new Error(`${error}:${error.message}`)
+                    throw new Error(`${errorMsg}:${error.message}`)
+                    }
+                await new Promise(res=>setTimeout(res, 500))
             }
-
-            await new Promise(res=>setTimeout(res, 500))
-        }
-
+        }         
     }
 
     async navigation(url){

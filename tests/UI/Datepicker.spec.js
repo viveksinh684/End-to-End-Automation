@@ -15,7 +15,7 @@ while(((await page.locator('.ui-datepicker-month').textContent()) !==expectedmon
     await page.getByText('Next', { exact: true }).click()
 }
 
-await page.waitForTimeout(3000)
+await page.waitForTimeout(5000)
 
 
 })
