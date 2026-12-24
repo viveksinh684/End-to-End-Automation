@@ -13,7 +13,7 @@ test('Roughwork test for saucedemo validation', async ({ page }) => {
     // await page.getByRole('button', { name: 'Open Menu' }).click()
     // await page.getByRole('button', { name: 'Logout' }).click()
 
-    await page.locator('.inventory_item').first().waitFor()
+    // await page.locator('.inventory_item').first().waitFor()
     const allprd = await page.locator('.inventory_item').all()
     // console.log(allprd);
 
@@ -29,7 +29,7 @@ test('Roughwork test for saucedemo validation', async ({ page }) => {
 
     }
 
-    // await page.waitForTimeout(3000)
+    await page.waitForTimeout(3000)
     
 
 
